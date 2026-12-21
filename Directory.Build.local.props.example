@@ -1,0 +1,9 @@
+<Project>
+  <PropertyGroup>
+    <!-- Set this to the folder containing Tyranny.exe, or leave it empty for the default Steam library. -->
+    <TyrannyDir></TyrannyDir>
+    <!-- Uncomment either path to override its default independently. -->
+    <!-- <TyrannyManagedDir>$(TyrannyDir)\Data\Managed</TyrannyManagedDir> -->
+    <!-- <BepInExCoreDir>$(TyrannyDir)\BepInEx\core</BepInExCoreDir> -->
+  </PropertyGroup>
+</Project>

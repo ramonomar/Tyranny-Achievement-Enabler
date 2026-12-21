@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net35</TargetFramework>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Version>1.0.0</Version>
+    <Product>Tyranny Achievement Enabler</Product>
+    <Description>Preserves achievement eligibility when enabling cheats in Tyranny.</Description>
+    <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
+    <DebugType Condition="'$(Configuration)' == 'Release'">none</DebugType>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="BepInEx" HintPath="$(BepInExCoreDir)\BepInEx.dll" Private="false" />
+    <Reference Include="0Harmony" HintPath="$(BepInExCoreDir)\0Harmony.dll" Private="false" />
+    <Reference Include="UnityEngine" HintPath="$(TyrannyManagedDir)\UnityEngine.dll" Private="false" />
+    <Reference Include="Assembly-CSharp" HintPath="$(TyrannyManagedDir)\Assembly-CSharp.dll" Private="false" />
+    <Reference Include="Assembly-CSharp-firstpass" HintPath="$(TyrannyManagedDir)\Assembly-CSharp-firstpass.dll" Private="false" />
+  </ItemGroup>
+
+  <Target Name="ValidateLocalReferences" BeforeTargets="PrepareForBuild">
+    <Error Condition="'%(Reference.HintPath)' != '' and !Exists('%(Reference.HintPath)')"
+           Text="Missing local reference '%(Reference.HintPath)'. Check TyrannyDir, TyrannyManagedDir and BepInExCoreDir in Directory.Build.local.props." />
+  </Target>
+</Project>

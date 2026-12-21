@@ -1,0 +1,9 @@
+<Project>
+  <Import Project="Directory.Build.local.props" Condition="Exists('$(MSBuildThisFileDirectory)Directory.Build.local.props')" />
+
+  <PropertyGroup>
+    <TyrannyDir Condition="'$(TyrannyDir)' == ''">$(MSBuildProgramFiles32)\Steam\steamapps\common\Tyranny</TyrannyDir>
+    <TyrannyManagedDir Condition="'$(TyrannyManagedDir)' == ''">$(TyrannyDir)\Data\Managed</TyrannyManagedDir>
+    <BepInExCoreDir Condition="'$(BepInExCoreDir)' == ''">$(TyrannyDir)\BepInEx\core</BepInExCoreDir>
+  </PropertyGroup>
+</Project>
