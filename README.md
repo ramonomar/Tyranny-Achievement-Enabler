@@ -7,7 +7,13 @@ This plugin prevents the `iroll20s` console command from disabling achievements.
 > [!IMPORTANT]
 > The console still displays **Cheats Enabled - Warning - Achievements disabled for this game.** Tyranny prints this hardcoded message whenever cheats are enabled. Check the [BepInEx log](#verify-the-installation) to confirm that the patch loaded.
 
-**Start with a new campaign or a save from before achievements were disabled.** The plugin leaves an existing block in place, including one inherited through New Game+. It cannot recover missed achievements. Tyranny can record an achievement as complete internally even when it skips the platform unlock.
+## Existing saves
+
+**Start with a new campaign or a save from before achievements were disabled.** The plugin leaves an existing block in place, including one inherited through New Game+.
+
+To continue with the same save, see [Re-Enabling Achievements in Tyranny](https://www.reddit.com/r/TyrannyGame/comments/5eeeck/reenabling_achievements_in_tyranny/), a community guide on Reddit that explains how to edit the save manually. **Back up your `.savegame` file before editing it.**
+
+Re-enabling achievements does not retroactively unlock any that Tyranny already marked as complete while achievements were disabled.
 
 ## Requirements
 
