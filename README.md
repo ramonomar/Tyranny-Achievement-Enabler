@@ -1,6 +1,6 @@
 # Tyranny Achievement Enabler
 
-Version 1.0.0 · Tyranny (2016) · Windows / Steam · BepInEx 5
+Version 1.0.0 · Tyranny (2016) · Windows x64 · BepInEx 5
 
 This plugin prevents the `iroll20s` console command from disabling achievements. You can still toggle cheats on and off. Tyranny checks the original requirements and handles each unlock.
 
@@ -18,7 +18,15 @@ This plugin prevents the `iroll20s` console command from disabling achievements.
 | BepInEx 5 for Unity Mono, x64 | 5.4.23.6 |
 | HarmonyX supplied with BepInEx | 2.9.0.0 in `BepInEx\core\0Harmony.dll` |
 
-The compiled plugin uses the game's runtime and BepInEx's copy of HarmonyX. The .NET SDK is only needed to build from source. Other game builds and storefronts are untested.
+The compiled plugin uses the game's runtime and BepInEx's copy of HarmonyX. The .NET SDK is only needed to build from source.
+
+## Compatibility
+
+The plugin has been tested only on Tyranny 1.2.1.160 (Steam, Windows x64). **The GOG edition has not been tested.**
+
+The plugin does not check the game version or storefront. Other builds may work if BepInEx loads the plugin for `Tyranny.exe`, the required game methods are present, and `Game.CommandLine.IRoll20s()` contains the [expected instruction sequence](#how-it-works).
+
+Before using `iroll20s` on an untested build, [check the BepInEx log](#verify-the-installation) to confirm that the patch is active.
 
 ## Installation
 
