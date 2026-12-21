@@ -1,7 +1,5 @@
 # Tyranny Achievement Enabler
 
-Version 1.0.0 · Tyranny (2016) · Windows x64 · BepInEx 5
-
 This plugin prevents the `iroll20s` console command from disabling achievements. You can still toggle cheats on and off. Tyranny checks the original requirements and handles each unlock.
 
 > [!IMPORTANT]
