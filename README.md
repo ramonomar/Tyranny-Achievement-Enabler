@@ -34,11 +34,9 @@ The plugin does not check the game version or storefront. BepInEx must be able t
 
 ## Installation
 
-1. Close Tyranny and open the folder containing `Tyranny.exe`.
-2. If you haven't installed BepInEx 5 yet, extract [`BepInEx_win_x64_5.4.23.6.zip`](https://github.com/BepInEx/BepInEx/releases/download/v5.4.23.6/BepInEx_win_x64_5.4.23.6.zip) into the game folder, launch Tyranny once, and close it.
-3. Download [`TyrannyAchievementEnabler-1.0.0.zip`](https://github.com/ramonomar/Tyranny-Achievement-Enabler/releases/download/v1.0.0/TyrannyAchievementEnabler-1.0.0.zip) and extract it into the game folder. Replace the old DLL if prompted.
-4. Check that the DLL is at `BepInEx\plugins\TyrannyAchievementEnabler\TyrannyAchievementEnabler.dll`. Keep only one copy of this DLL under `BepInEx\plugins`.
-5. Launch Tyranny and [verify the installation](#verify-the-installation) before using `iroll20s`.
+1. Download [`TyrannyAchievementEnabler-1.0.0.zip`](https://github.com/ramonomar/Tyranny-Achievement-Enabler/releases/download/v1.0.0/TyrannyAchievementEnabler-1.0.0.zip) and extract it into the game folder. Replace the old DLL if prompted.
+2. Check that the DLL is at `BepInEx\plugins\TyrannyAchievementEnabler\TyrannyAchievementEnabler.dll`. Keep only one copy of this DLL under `BepInEx\plugins`.
+3. Launch Tyranny and [verify the installation](#verify-the-installation) before using `iroll20s`.
 
 The ZIP contains only the plugin DLL in its installation folder. Leave the game assemblies and BepInEx core files in place. No configuration is required.
 
